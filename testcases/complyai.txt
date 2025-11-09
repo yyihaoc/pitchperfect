@@ -1,0 +1,20 @@
+Pitch Script
+Hello. We are ComplyAI. Today, in-house legal teams at large corporations are completely overwhelmed. They are trying to monitor millions of internal communications—emails, Slack, Teams—to prevent data privacy breaches, anti-trust violations, and other regulatory risks. This is a manual, impossible task.
+
+Our solution is an AI platform that automates this process. We use advanced NLP transformers to analyze communications in real-time. Our system can understand context and nuance, and it flags high-risk conversations for immediate review by the legal team. This is a 10x improvement over legacy keyword-search systems.
+
+Our technology is built on a proprietary LLM that we trained on a dataset of regulatory enforcement actions and corporate legal documents. This gives us unparalleled accuracy. The architecture is secure and can be deployed on-premise to ensure total data privacy for our clients.
+
+We are planning to sell this as a B2B SaaS product. We believe the global market for this is enormous. We are raising a seed round to hire 5 more AI engineers to finish product development and to build our initial sales team.
+
+What we are applying for
+A pre-seed investment from Antler. Antler is an early-stage VC that invests in exceptional founders "from day zero," often before a product is fully built. They look for strong evidence of founder-market fit, a massive market opportunity, and early validation that the team can execute.
+
+What we want to express
+Strong Founder-Market Fit: One co-founder is a 10-year former General Counsel at a multinational corporation who personally faced this compliance nightmare. The other co-founder is an AI/NLP PhD who led R&D at a major cybersecurity firm.
+
+Massive, Quantified Market: The global market for regulatory compliance software is a $50B+ industry, and our specific serviceable addressable market (SAM) targeting global-2000 companies is $8B.
+
+Early Traction & Validation: We aren't just building this. We have 3 signed Letters of Intent (LOIs) from legal departments at major banks and tech companies, representing a potential $150,000 in Annual Recurring Revenue (ARR).
+
+A Clear Business Model: This is a B2B SaaS, with an annual subscription fee of $50,000 per 1,000 employees. Our seed round is to convert our LOIs into paid pilots and scale our sales team.
